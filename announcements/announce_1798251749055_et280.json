@@ -1,0 +1,7 @@
+{
+  "title": "et.280 更新：接入 Nightmare 最新图片生成后端",
+  "content": "大家好，Nightmare Road-ET 已发布最新版 et.280（354）。\n\n本次更新：\n1) 已完整克隆并核验 Nightmare 作者仓库 nightmare-mobile、npuforge、local-dream 的源码，使用最新 Nightmare 后端源码编译替换旧后端；64 位设备默认使用 Nightmare 后端出图，修复旧版出图后端缺失、参数不兼容与 sdxlmnn 被排除的问题。Anima DiT（单文件）保留内置引擎回退。\n2) 同步升级 QNN 2.51 运行时、DiT 引擎 ABI 111 与 v69~v85 Hexagon skels。\n3) 继续保留 et.279 全部修复：共享图片社区作品名显示与搜索、16GB 存储 / 3GB 运存与 3G 弱网兼容、软件内公告多镜像拉取。\n4) 软件仍计划暂时停更；后续如需要更新、反馈问题或提意见，请先升级到最新版再通过 QQ 群联系：853129623。作者目前还有 AbyssSeek 模型在内测和训练中，想来内测可以联系群主。\n\n请通过软件内“检查更新”或官网下载最新版，覆盖安装不影响模型、账号和收藏。",
+  "target": "全部",
+  "ts": 1798251749055,
+  "from": "admin"
+}
