@@ -1,0 +1,7 @@
+{
+  "title": "et.284 更新：32 位手机启动修复；电脑版 4.1.0 五页界面、图生图/LoRA/ControlNet 与完整引擎",
+  "content": "大家好，Nightmare Road-ET 已发布安卓 et.284（358）与 NIGTM Desktop 4.1.0（Windows 便携版）。\n\n安卓版：\n1) 修复 32 位设备进入软件后被错误显示为已开启 Nightmare 引擎的问题：32 位不再误默认开启，固定显示「内置引擎（32 位设备自动使用）」，只有 arm64 才可选择 Nightmare。\n2) 加固 32 位 ROM 启动：后端服务、模型转换、放大三处统一接入 EngineExec；当原生库目录没有执行权限或首次 exec 报 Permission denied 时，自动复制引擎到应用可写目录、chmod 后重试一次，仍失败会给出真实原因。\n3) 保留 et.283：Civitai 401/429 自动换源重试、API Key 只发 civitai.com；32 位内置 CPU 引擎与真实画布上限。\n\n电脑版 4.1.0（desktop-java 全量重构）：\n1) 五页手机同款界面「模型 / 生成 / 社区 / 历史 / 设置」，内置官方完整 stable-diffusion.cpp CPU 引擎（sd-cli.exe + stable-diffusion.dll）与 JRE21，解压运行 NIGTM.exe 即可，无需另装 Java。\n2) 模型页支持本地导入 .safetensors/.ckpt/.gguf、LoRA 导入、Civitai 版本 ID 与直链在线下载（断点续传、源探测、401/429 换源、API Key 隔离）。\n3) 生成页支持文生图、图生图（--init-img/--strength）、LoRA、ControlNet（--control-net/--control-image/--control-strength）、5 种画幅、采样器/步数/CFG/种子/1~4 张与实时预览。\n4) 新增生成历史页（缩略图、原图、复用参数、删除）、公告、桌面版更新检查与缓存清理。\n\n边界说明：电脑版是 CPU 完整推理引擎，Windows 上没有手机端的 QNN/NPU、OpenCL GPU、Anima DiT 与 .mnn 专属包实现，相关入口保持锁定并如实说明。本机为 Linux 云主机，已完成源码编译、离屏界面渲染、真实参数对接测试与隔离环境端到端链路模拟，但未在 Windows/安卓真机上实测；32 位特定 ROM 的 SELinux/exec 限制仍需真机反馈。\n\n下载：官网 https://etc.tw.kg 或 GitHub Releases（安卓 v358-et.284，电脑 desktop-v4.1.0）。\n软件仍计划暂时停更；更新、反馈请联系 QQ 群 853129623 群主。\n\n—— ET / Nightmare Road-ET 开发者",
+  "target": "全部",
+  "ts": 1798347711386,
+  "from": "admin"
+}
